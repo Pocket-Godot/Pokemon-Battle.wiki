@@ -9,6 +9,7 @@
 - [ ] More mons on standby
 - [ ] Switching
 - [ ] Stats and Types
+- [ ] Speed-based turns
 - [ ] More Moves
 - [ ] Items
 - [ ] Abilities
