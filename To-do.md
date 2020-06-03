@@ -1,13 +1,21 @@
 ## Milestone 1: Singles
 - [ ] Layout with one unit on each side.
 - [ ] Figure out game logic (in game states)
-- [ ] Implement a damaging move)
+- [ ] Implement a damaging move (Pound)
 - [ ] Fainting
+- [ ] Win/Lose Outcome
 
-## Milestone 2: Doubles
+## Milestone 2: Variety
+- [ ] More mons on standby
+- [ ] Switching
+- [ ] Stats and Types
+- [ ] More Moves
+- [ ] Items
+- [ ] Abilities
+
+## Milestone 3: Doubles
 - [ ] Implement targeting
-
-## Milestone 3: Varying Opponents
+- [ ] AoE moves
 
 ## Milestone 4: Quads (personal)
 - [ ] Implement formation
