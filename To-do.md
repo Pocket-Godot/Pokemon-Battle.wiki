@@ -1,16 +1,16 @@
 ## Milestone 1: Singles
-- [ ] Layout with one unit on each side.
-- [ ] Figure out game logic (in game states)
-- [ ] Implement a damaging move (Pound)
-- [ ] Fainting
-- [ ] Win/Lose Outcome
+- [X] Layout with one unit on each side.
+- [X] Figure out game logic (in game states)
+- [X] Implement a damaging move (Pound)
+- [X] Fainting
+- [X] Win/Lose Outcome
 
 ## Milestone 2: Variety
 - [ ] More mons on standby
 - [ ] Switching
-- [ ] Stats and Types
+- [X] Stats and Types
 - [ ] Speed-based turns
-- [ ] More Moves
+- [X] More Moves
 - [ ] Items
 - [ ] Abilities
 
