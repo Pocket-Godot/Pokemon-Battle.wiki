@@ -6,10 +6,10 @@ graph TD;
     Commands-->Switch;
     Moves-->UsedMove;
     Switch-->UsedMove;
-    UsedMove-->SwicthOutKOed;
+    UsedMove-->SwitchOutKOed;
     UsedMove-->YouWin;
     UsedMove-->YouLose;
-    SwicthOutKoed-->Commands
+    SwitchOutKOed-->Commands
 ```
 
 ## States
